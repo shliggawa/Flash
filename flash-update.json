@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.2.110",
-  "downloadUrl": "https://github.com/shliggawa/Flash/releases/download/flash-v0.2.110/FlashSetup-0.2.110-x64.exe",
-  "sha256": "be99a06fc3119513bb618894a13fb7a53cf4ac6ff094c69a8344cbb5354d4e01",
+  "latestVersion": "0.2.111",
+  "downloadUrl": "https://github.com/shliggawa/Flash/releases/download/flash-v0.2.111/FlashSetup-0.2.111-x64.exe",
+  "sha256": "d8fb2a81f2eca019a320081a6a07592d7929ab94a8935f4bbeae714879564180",
   "minimumWindowsVersion": "10",
-  "changelog": "Adds direct-download web bundle handling, improved library sync, sign-out account isolation fixes, and updated Flash Air installer support."
+  "changelog": "Makes account sign-in more reliable (keeps waiting through network hiccups, recovers lost replies, signs out only when the link is invalid) and adds a Use code fallback."
 }
